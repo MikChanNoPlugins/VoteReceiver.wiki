@@ -1,4 +1,4 @@
-**Important: due to a bug in this monitor, it is possible to receive votes from it only if the `port` field in the config.yml file is set to `80`.**
+**Important: due to a bug in this monitoring, it is possible to receive votes from it only if the `port` field in the config.yml file is set to `80`.**
 
 1. Go to the "УПРАВЛЕНИЕ ПРОЕКТАМИ" section, find the desired project, and click on the "Редактировать" button.
 
